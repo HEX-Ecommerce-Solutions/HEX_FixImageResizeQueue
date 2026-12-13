@@ -1,0 +1,18 @@
+Copyright (c) 2026 HEX Ecommerce Solutions
+
+This module is distributed under a dual license, at your option, the same
+terms used by Adobe Commerce and Magento Open Source:
+
+  - Open Software License 3.0 (OSL-3.0)
+    https://opensource.org/license/osl-3-0-php
+  - Academic Free License 3.0 (AFL-3.0)
+    https://opensource.org/license/afl-3-0-php
+
+SPDX-License-Identifier: OSL-3.0 OR AFL-3.0
+
+The full text of each license is available at the URLs above. By using this
+software you accept the terms of one of them, at your choice.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.

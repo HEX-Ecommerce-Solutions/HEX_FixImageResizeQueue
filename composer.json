@@ -1,0 +1,37 @@
+{
+    "name": "hex-ecommerce/module-fix-image-resize-queue",
+    "description": "Corrige a fila de redimensionamento de imagem do admin do Magento 2, agendando o resize com o nome de arquivo persistido na galeria em vez do nome temporário anterior à movimentação.",
+    "type": "magento2-module",
+    "license": [
+        "OSL-3.0",
+        "AFL-3.0"
+    ],
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": ">=103.0.0",
+        "magento/module-catalog": ">=104.0.0",
+        "magento/module-media-storage": ">=100.4.0"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "HEX\\FixImageResizeQueue\\": ""
+        }
+    },
+    "keywords": [
+        "magento2",
+        "magento",
+        "media",
+        "image",
+        "resize",
+        "queue",
+        "adminhtml"
+    ],
+    "homepage": "https://github.com/HEX-Ecommerce-Solutions/HEX_FixImageResizeQueue",
+    "support": {
+        "source": "https://github.com/HEX-Ecommerce-Solutions/HEX_FixImageResizeQueue",
+        "issues": "https://github.com/HEX-Ecommerce-Solutions/HEX_FixImageResizeQueue/issues"
+    }
+}
